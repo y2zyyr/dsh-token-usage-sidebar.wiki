@@ -1,0 +1,5 @@
+= dsh-token-usage-sidebar
+
+Token Usage Insights for DeepSeek Harness.
+
+Detailed v1.0.0 documentation is published in the following wiki pages.
